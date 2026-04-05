@@ -1,5 +1,8 @@
 ## Hi there 👋
 
+I am a recent graduate from the Naval Architecture and Marine Engineering dept. at NTUA. Patiently going through my military service while waiting for MSc application results. 
+
+![](https://komarev.com/ghpvc/?username=jskoun&style=flat-square)
 <!--
 **jskoun/jskoun** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
