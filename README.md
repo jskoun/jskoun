@@ -1,6 +1,7 @@
-## Hi there 👋
+## ✨ Hi,
 
-I am a recent graduate from the Naval Architecture and Marine Engineering dept. at NTUA. Patiently going through my military service while waiting for MSc application results. 
+I am a graduate of the Naval Architecture and Marine Engineering dept. at NTUA. Interested in ML and Optimization applied to Robotics and Control deployed on real hardware. Personal projects are a bit messy and still under development. 
+
 
 ![](https://komarev.com/ghpvc/?username=jskoun&style=flat-square)
 <!--
